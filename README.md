@@ -17,15 +17,7 @@ a fix with no test, and a test that proves nothing. Then it accepts the work.
 
 ## How it works
 
-```mermaid
-flowchart LR
-    T[Jira ticket] --> P[Planner<br/>can only read]
-    P -->|list of files| W[Worker<br/>can change only those files]
-    W -->|finish| G{Checks}
-    G -->|refused, with the reason| W
-    G -->|all pass| H[A person says yes]
-    H --> D[Draft pull request]
-```
+![A Jira ticket goes to a planner that can only read, then to a worker that can change only the planned files. Checks send the work back or pass it to a person, who approves the draft pull request.](docs/how-it-works.svg)
 
 | Part | What it does | File |
 |---|---|---|

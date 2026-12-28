@@ -68,7 +68,7 @@ The test command must accept file names at the end, because check 6 runs only th
 ## Measure it
 
 ```bash
-python evals/run.py --runs 3    # spends real money: $1 at most for each of the 30 runs
+python evals/run.py --runs 3    # spends real money: about $1 at most for each of the 30 runs
 ```
 
 This solves five tickets with the checks on and with them off, then runs hidden tests the model never sees. The number to look

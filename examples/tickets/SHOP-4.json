@@ -1,0 +1,8 @@
+{
+  "key": "SHOP-4",
+  "summary": "Limit each item to 5 per customer",
+  "description": "A cart may hold at most 5 of one item. Going over the limit, in one step or by adding more later, should raise CartError and leave the cart as it was.",
+  "labels": [
+    "agent-ready"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "key": "SHOP-1",
+  "summary": "A $50.00 order still pays shipping",
+  "description": "The shipping page says orders of $50 or more ship free. A customer ordered exactly $50.00 and paid $4.99 for shipping.",
+  "labels": [
+    "agent-ready"
+  ]
+}

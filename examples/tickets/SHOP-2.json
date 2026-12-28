@@ -1,0 +1,8 @@
+{
+  "key": "SHOP-2",
+  "summary": "Coupon codes only work in capital letters",
+  "description": "Customers type \"welcome10\" or paste \" WELCOME10 \" with spaces and get no discount. Both should work. A code that does not exist should still give no discount.",
+  "labels": [
+    "agent-ready"
+  ]
+}

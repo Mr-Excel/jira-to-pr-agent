@@ -1,0 +1,35 @@
+[project]
+name = "jira-to-pr-agent"
+version = "0.1.0"
+description = "A small agent harness that turns a Jira ticket into a draft pull request, and checks the work before you see it."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Ahmad Raza", email = "ahmadraza600@gmail.com" }]
+dependencies = ["anthropic>=2.25", "httpx2>=2", "pytest>=8"]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6"]
+
+[project.scripts]
+jira-to-pr = "jira_to_pr.cli:main"
+
+[project.urls]
+Author = "https://ahmadraza.app"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM"]
+ignore = ["E501", "S101", "S105", "S106", "S108", "S603", "S607"]

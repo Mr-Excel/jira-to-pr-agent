@@ -1,0 +1,8 @@
+{
+  "key": "SHOP-3",
+  "summary": "Coupon total is sometimes one cent off",
+  "description": "With WELCOME10 on an order of 1005 cents, the discount should be 101 cents, because half a cent rounds up. We get 100. Finance reports the same problem on other orders.",
+  "labels": [
+    "agent-ready"
+  ]
+}

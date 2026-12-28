@@ -179,10 +179,8 @@ def _talk(
                 error=result.error,
                 result=result.text[:2000],
             )
-            if result.done:
-                return (
-                    result.done
-                )  # ignore any later call in the same reply, or it could change work that was already checked
+            if result.done:  # ignore any later call in this reply: the work is already checked
+                return result.done
             results.append(
                 {"type": "tool_result", "tool_use_id": call["id"], "content": result.text, "is_error": result.error}
             )
